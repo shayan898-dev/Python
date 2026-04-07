@@ -1,0 +1,14 @@
+Task 6: The Method Trap
+Take this list: names = ["Zara", "Abid", "Musa"]
+
+Write the code to sort this list and print it.
+
+Constraint: You must ensure the output is not None.
+
+Task 7: Data Integration
+Start with: tech_stack = ["Python", "Flask"]
+
+Use a single method to add "HTML", "CSS", and "JS" to the end of the list at once.
+
+Print the final length of the list.
+'''
